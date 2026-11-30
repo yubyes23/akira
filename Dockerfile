@@ -1,1 +1,2 @@
-FROM hjpwyb/metatube-server:latest
+FROM jiangrui1994/cloudsaver:latest
+WORKDIR /app
