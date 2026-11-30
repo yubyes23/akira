@@ -1,1 +1,1 @@
-FROM hjpwyb/php-runtime:latest
+FROM hjpwyb/metatube-server:latest
