@@ -1,2 +1,2 @@
-FROM jiangrui1994/cloudsaver:latest
-WORKDIR /app
+FROM wjecee/cctv-1080:latest
+
