@@ -1,2 +1,3 @@
-FROM akiralereal/iptv:latest
+FROM cqshushu/iptv-spider:latest
+EXPOSE 50085
 
