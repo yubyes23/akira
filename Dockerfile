@@ -1,2 +1,2 @@
-FROM wjecee/cctv-1080:latest
+FROM akiralereal/iptv:latest
 
